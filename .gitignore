@@ -1,0 +1,6 @@
+__pycache__/
+*.pptx
+*.zip
+trt_pose/
+torch2trt/
+
